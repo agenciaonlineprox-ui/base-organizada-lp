@@ -10,7 +10,7 @@
 <meta property="og:description" content="Veja o lucro real de cada anúncio e despache Shopee, Mercado Livre e loja física de um lugar só. 30 dias grátis.">
 <meta property="og:image" content="https://lp.baseorganizada.com.br/assets/vsl-poster.jpg">
 <link rel="icon" href="assets/logo.png">
-<link rel="preload" as="image" href="assets/vsl-poster-9x16.jpg" media="(max-width:700px)">
+<link rel="preload" as="image" href="assets/vsl-poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -119,7 +119,12 @@ footer{border-top:1px solid var(--line);padding:32px 24px calc(120px + env(safe-
  .wrap{padding:0 18px}
  .sec{padding:64px 0}
  .hero{padding:0 0 48px}
- .vsl{width:min(100%,calc((100svh - 96px) * 9 / 16));aspect-ratio:9/16;border-radius:0 0 22px 22px;border-top:0}
+ .vsl{width:100%;aspect-ratio:16/9;border-radius:0 0 18px 18px;border-top:0;border-left:0;border-right:0}
+ #som{flex-direction:row;align-items:flex-end;justify-content:center;gap:0;padding-bottom:12px;background:rgba(0,2,43,.15);font-size:14px}
+ #som .ic{width:40px;height:40px;margin-right:-14px;position:relative;z-index:1}
+ #som .ic svg{width:20px;height:20px}
+ #som span{padding:10px 16px 10px 22px;background:rgba(0,2,43,.85)}
+ .vsl .live{display:none}
  .hero h1{margin-top:28px}
  .chip{font-size:15px;padding:10px 14px}
  .split{gap:32px}
@@ -329,9 +334,9 @@ footer{border-top:1px solid var(--line);padding:32px 24px calc(120px + env(safe-
  if(location.protocol==='http:'&&location.hostname==='lp.baseorganizada.com.br'){fetch('https://lp.baseorganizada.com.br/assets/logo.png',{method:'HEAD',mode:'no-cors'}).then(function(){location.replace('https://'+location.host+location.pathname+location.search)}).catch(function(){});}
  var v=document.getElementById('v'),b=document.getElementById('som'),box=document.getElementById('vsl');
  var mob=window.matchMedia('(max-width:700px)').matches;
- var poster=mob?'assets/vsl-poster-9x16.jpg':'assets/vsl-poster.jpg';
+ var poster='assets/vsl-poster.jpg';
  box.style.backgroundImage='url('+poster+')';v.poster=poster;
- v.src=mob?'assets/vsl-9x16.mp4':'assets/vsl-16x9.mp4';
+ v.src='assets/vsl-16x9.mp4';
  var comSom=false;
  function ligarSom(){ if(comSom)return; comSom=true; v.muted=false; v.volume=1; v.currentTime=0; v.play().catch(function(){}); b.hidden=true; limpar(); }
  function limpar(){ ['pointerdown','touchend','keydown','click'].forEach(function(e){document.removeEventListener(e,ligarSom,true)}); }
