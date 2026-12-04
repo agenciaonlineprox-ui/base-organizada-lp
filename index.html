@@ -2,251 +2,356 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#00022B">
 <title>Base Organizada — Pare de vender no escuro</title>
-<meta name="description" content="ERP para quem vende na Shopee e no Mercado Livre: lucro real de cada anúncio, pedidos, notas e etiquetas num lugar só. 30 dias grátis.">
+<meta name="description" content="ERP para quem vende na Shopee, no Mercado Livre e na loja física: lucro real de cada anúncio, pedidos, notas e etiquetas num lugar só. 30 dias grátis.">
 <meta property="og:title" content="Base Organizada — Pare de vender no escuro">
 <meta property="og:description" content="Veja o lucro real de cada anúncio e despache Shopee, Mercado Livre e loja física de um lugar só. 30 dias grátis.">
-<meta property="og:image" content="assets/vsl-poster.jpg">
+<meta property="og:image" content="https://lp.baseorganizada.com.br/assets/vsl-poster.jpg">
 <link rel="icon" href="assets/logo.png">
+<link rel="preload" as="image" href="assets/vsl-poster-9x16.jpg" media="(max-width:700px)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#00022B}
-a{color:#7fb8ff}a:hover{color:#ffffff}
-.btn:hover{filter:brightness(1.12)}
-.ghost:hover{background:rgba(255,255,255,.08)}
+:root{--bg:#00022B;--bg2:#000118;--blue:#017AFF;--txt:#FEFEFE;--mut:#C9D4F5;--mut2:#8F9BC7;--line:#10164a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.sec{padding:88px 0}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.display{margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1;letter-spacing:.3px}
+.h2{font-size:clamp(34px,5vw,62px)}
+.b{color:var(--blue)}
+.eyebrow{margin:0 0 12px;color:#7fb8ff;font-weight:800;letter-spacing:.1em;font-size:13px;text-transform:uppercase}
+.lead{margin:20px auto 0;max-width:720px;font-size:clamp(16px,2vw,19px);line-height:1.6;color:var(--mut)}
+.center{text-align:center}
 
-html{scroll-behavior:smooth}*{box-sizing:border-box}img{max-width:100%}
-.vsl{position:relative;margin:48px auto 0;max-width:960px;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(1,122,255,.45);box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 80px rgba(1,122,255,.25);background:#000}
-.vsl video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-#som{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:14px 22px;border:0;border-radius:999px;background:#017AFF;color:#fff;font:800 16px Inter,sans-serif;cursor:pointer;box-shadow:0 0 0 8px rgba(1,122,255,.25),0 0 40px rgba(1,122,255,.7);animation:pulse 1.6s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 16px rgba(1,122,255,.08),0 0 50px rgba(1,122,255,.9)}}
-@media (max-width:700px){.vsl{aspect-ratio:9/16;max-width:420px}}
+/* ===== HERO / VSL ===== */
+.hero{position:relative;padding:28px 0 64px;text-align:center;background:radial-gradient(900px 520px at 50% 18%,rgba(1,122,255,.28),transparent 70%)}
+.vsl{position:relative;margin:0 auto;width:min(960px,100%);aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000 center/cover no-repeat;border:1px solid rgba(1,122,255,.5);box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 90px rgba(1,122,255,.28)}
+.vsl video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.vsl .live{position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(0,2,43,.7);backdrop-filter:blur(6px);font-size:12px;font-weight:800;letter-spacing:.08em}
+.vsl .live i{width:8px;height:8px;border-radius:50%;background:#ff3b4e;box-shadow:0 0 10px #ff3b4e;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+#som{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:0;padding:0;background:rgba(0,2,43,.35);color:#fff;font:900 18px Inter,sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#som[hidden]{display:none}
+#som .ic{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:var(--blue);box-shadow:0 0 0 0 rgba(1,122,255,.6);animation:ring 1.5s infinite}
+#som span{padding:10px 18px;border-radius:999px;background:rgba(0,2,43,.8);backdrop-filter:blur(6px)}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(1,122,255,.7)}100%{box-shadow:0 0 0 30px rgba(1,122,255,0)}}
+.hero h1{margin:40px auto 0;max-width:980px;font-size:clamp(44px,8vw,100px);line-height:.95}
+.integ{margin:28px auto 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;max-width:760px}
+.integ .lbl{width:100%;margin:0 0 4px;font-size:13px;font-weight:800;letter-spacing:.1em;color:#7fb8ff;text-transform:uppercase}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;background:rgba(1,122,255,.12);border:1px solid rgba(1,122,255,.6);font-weight:800;font-size:16px}
+.chip svg{flex:none}
+.chip .ok{width:20px;height:20px;border-radius:50%;background:#16a34a;display:grid;place-items:center}
+
+/* ===== CTA PREMIUM ===== */
+.cta{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:20px 34px;border-radius:999px;color:#fff;text-decoration:none;font-weight:900;font-size:19px;letter-spacing:.01em;overflow:hidden;isolation:isolate;
+ background:linear-gradient(135deg,#2a8dff 0%,#017AFF 45%,#0052d6 100%);
+ box-shadow:0 10px 30px rgba(1,122,255,.55),0 0 0 1px rgba(255,255,255,.18) inset,0 -3px 0 rgba(0,0,0,.18) inset;
+ transition:transform .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:transparent}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 48%,transparent 66%);transform:translateX(-120%);animation:shine 2.8s ease-in-out infinite}
+.cta{animation:glow 2.2s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 10px 30px rgba(1,122,255,.55),0 0 0 0 rgba(1,122,255,.55),0 0 0 1px rgba(255,255,255,.18) inset}50%{box-shadow:0 14px 44px rgba(1,122,255,.85),0 0 0 10px rgba(1,122,255,0),0 0 0 1px rgba(255,255,255,.3) inset}}
+@keyframes shine{0%,35%{transform:translateX(-120%)}75%,100%{transform:translateX(120%)}}
+.cta .tx{display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;text-align:left}
+.cta small{font-size:12px;font-weight:700;opacity:.85;letter-spacing:.06em;text-transform:uppercase}
+.cta .arr{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;flex:none}
+.cta .arr svg{animation:nudge 1.2s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(4px)}}
+.cta:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 16px 44px rgba(1,122,255,.75),0 0 0 1px rgba(255,255,255,.25) inset}
+.cta:active{transform:scale(.97)}
+.cta-wrap{margin-top:32px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.cta-note{font-size:14px;color:var(--mut2)}
+
+/* botão flutuante */
+.float{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;background:linear-gradient(180deg,rgba(0,2,43,0),rgba(0,2,43,.92) 40%);transform:translateY(0);transition:transform .35s ease}
+.float .cta{width:min(520px,100%);padding:16px 22px;font-size:18px;animation:pop 2.6s ease-in-out infinite,glow 2.2s ease-in-out infinite}
+@keyframes pop{0%,100%{transform:scale(1)}8%{transform:scale(1.04)}16%{transform:scale(1)}}
+
+/* ===== DOR ===== */
+.split{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.split>div{flex:1 1 420px;min-width:0}
+.conta{background:#FEFEFE;color:#0f172a;border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.conta .row{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:12px;background:#f1f5f9;font-weight:700;font-size:17px}
+.conta .row+.row{margin-top:8px}
+.conta .neg span:last-child{color:#c8102e;white-space:nowrap}
+
+/* ===== RECURSOS ===== */
+.feat{margin-top:72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.feat.rev{flex-wrap:wrap-reverse}
+.feat img{flex:0 1 300px;width:300px;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)}
+.feat>div{flex:1 1 420px;min-width:0}
+.feat h3{margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15}
+.feat p.t{margin:14px 0 0;font-size:18px;line-height:1.6;color:var(--mut)}
+.pills{margin-top:32px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pills span{padding:11px 18px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid var(--blue);font-weight:700;font-size:15px}
+
+/* antes/depois */
+.ad{margin-top:40px;display:flex;gap:28px;justify-content:center;align-items:center;flex-wrap:wrap}
+.ad figure{margin:0;flex:0 1 280px}
+.ad img{width:100%;border-radius:28px}
+.ad figcaption{margin-top:12px;font-weight:800}
+
+/* oferta */
+.offer{margin:0 auto;max-width:640px;padding:44px 32px;border-radius:30px;background:linear-gradient(180deg,#0a1255,#060b3d);border:2px solid var(--blue);box-shadow:0 0 90px rgba(1,122,255,.35);text-align:center}
+.offer .big{margin:10px 0 0;font-family:Anton,Impact,sans-serif;font-size:clamp(54px,9vw,88px);line-height:1;color:var(--blue)}
+.offer ul{list-style:none;margin:24px auto 0;padding:0;max-width:420px;text-align:left;font-size:17px;line-height:1.5;color:var(--mut)}
+.offer li{display:flex;gap:12px;align-items:flex-start;padding:8px 0}
+.offer li::before{content:"";flex:none;margin-top:2px;width:22px;height:22px;border-radius:50%;background:#16a34a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+
+/* faq */
+details{padding:20px 0;border-bottom:1px solid #1a2470}
+summary{cursor:pointer;font-size:18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--blue);font-size:26px;line-height:.8;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;font-size:17px;line-height:1.6;color:var(--mut)}
+
+footer{border-top:1px solid var(--line);padding:32px 24px calc(120px + env(safe-area-inset-bottom));text-align:center;font-size:14px;color:var(--mut2);display:flex;flex-direction:column;align-items:center;gap:12px}
+
+/* ===== CELULAR ===== */
+@media (max-width:700px){
+ .wrap{padding:0 18px}
+ .sec{padding:64px 0}
+ .hero{padding:0 0 48px}
+ .vsl{width:min(100%,calc((100svh - 96px) * 9 / 16));aspect-ratio:9/16;border-radius:0 0 22px 22px;border-top:0}
+ .hero h1{margin-top:28px}
+ .chip{font-size:15px;padding:10px 14px}
+ .split{gap:32px}
+ .split>div,.feat>div{flex-basis:100%}
+ .conta{padding:20px}
+ .conta .row{font-size:15px;padding:11px 13px}
+ .feat{margin-top:56px;gap:24px}
+ .feat img{width:min(280px,82%);margin:0 auto}
+ .feat h3{font-size:26px}
+ .feat p.t{font-size:16.5px}
+ .ad .arrow{transform:rotate(90deg)}
+ .offer{padding:34px 20px}
+ .cta{font-size:17px;padding:18px 22px;width:100%;max-width:420px}
+ .float .cta{font-size:16.5px;padding:14px 18px}
+ summary{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
-<div style="background:#00022B;color:#FEFEFE;font-family:Inter,system-ui,sans-serif;min-width:320px;overflow:hidden">
 
-<!-- NAV -->
-<header style="max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
-<img src="assets/logo.png" alt="Base Organizada" style="height:40px;width:auto">
-<nav style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-size:15px;font-weight:600">
-<a href="#recursos" style="color:#B9C6F0;text-decoration:none">Recursos</a>
-<a href="#implantacao" style="color:#B9C6F0;text-decoration:none">Implantação</a>
-<a href="#faq" style="color:#B9C6F0;text-decoration:none">Dúvidas</a>
-<a class="btn" href="https://baseorganizada.com.br" style="background:#017AFF;color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:800">Começar grátis</a>
-</nav>
-</header>
+<!-- HERO: VSL primeiro -->
+<section class="hero">
+ <div id="vsl" class="vsl" style="background-image:url(assets/vsl-poster.jpg)">
+  <video id="v" autoplay loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate nofullscreen noremoteplayback"></video>
+  <div class="live"><i></i>ASSISTA</div>
+  <button id="som" type="button" hidden aria-label="Ativar o som do vídeo">
+   <div class="ic"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 010 6M19 6a8 8 0 010 12"/></svg></div>
+   <span>Toque para ouvir</span>
+  </button>
+ </div>
 
-<!-- HERO -->
-<section style="max-width:1200px;margin:0 auto;padding:48px 24px 72px;text-align:center">
-<p style="display:inline-block;margin:0 0 24px;padding:8px 16px;border:1px solid rgba(1,122,255,.6);border-radius:999px;color:#7fb8ff;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase">ERP para quem vende na Shopee e no Mercado Livre</p>
-<h1 style="margin:0 auto;max-width:980px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(48px,8vw,104px);line-height:.95;text-transform:uppercase;letter-spacing:.5px">Pare de vender <span style="color:#017AFF">no escuro.</span></h1>
-<p style="margin:24px auto 0;max-width:720px;font-size:clamp(17px,2vw,21px);line-height:1.55;color:#C9D4F5">Veja o lucro real de cada anúncio e despache Shopee, Mercado Livre e loja física de um lugar só. Sem planilha, sem retrabalho e sem susto no fim do mês.</p>
-<div style="margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-<a class="btn" href="https://baseorganizada.com.br" style="background:#017AFF;color:#fff;text-decoration:none;padding:18px 30px;border-radius:999px;font-weight:900;font-size:18px;box-shadow:0 0 40px rgba(1,122,255,.55)">Começar sozinho · 30 dias grátis</a>
-<a class="ghost" href="#oferta" style="color:#fff;text-decoration:none;padding:18px 26px;border-radius:999px;font-weight:800;font-size:18px;border:2px solid #017AFF">Quero implantação guiada</a>
-</div>
-<p style="margin:16px 0 0;font-size:14px;color:#8F9BC7">Comece sozinho ou com implantação guiada pelo nosso time. Os dois começam com 30 dias grátis.</p>
-<div id="vsl" class="vsl">
-<video id="v" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate nofullscreen noremoteplayback" poster="assets/vsl-poster.jpg"></video>
-<button id="som" type="button"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 010 6M19 6a8 8 0 010 12"/></svg>Toque para ativar o som</button>
-</div>
+ <div class="wrap">
+  <h1 class="display">Pare de vender <span class="b">no escuro.</span></h1>
+  <p class="lead">Veja o lucro real de cada anúncio e despache seus pedidos de um lugar só. Sem planilha, sem retrabalho e sem susto no fim do mês.</p>
+
+  <div class="integ">
+   <p class="lbl">Integramos no momento com</p>
+   <span class="chip"><span class="ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Shopee</span>
+   <span class="chip"><span class="ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Mercado Livre</span>
+   <span class="chip"><span class="ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Loja física</span>
+  </div>
+
+  <div class="cta-wrap">
+   <a class="cta" href="https://baseorganizada.com.br"><span class="tx"><small>Comece agora</small>Cadastre-se · 30 dias grátis</span><span class="arr"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+   <span class="cta-note">Crie sua conta e comece a usar hoje.</span>
+  </div>
+ </div>
 </section>
 
 <!-- DOR -->
-<section style="background:#000118;border-top:1px solid #10164a;border-bottom:1px solid #10164a">
-<div style="max-width:1200px;margin:0 auto;padding:88px 24px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<div style="flex:1 1 440px;min-width:0">
-<p style="margin:0 0 12px;color:#FF5A6E;font-weight:800;letter-spacing:.1em;font-size:14px">A DOR</p>
-<h2 style="margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(38px,5vw,64px);line-height:1;text-transform:uppercase">Você vende muito. <span style="color:#FF5A6E">Mas sabe quanto sobra?</span></h2>
-<p style="margin:24px 0 0;font-size:18px;line-height:1.65;color:#C9D4F5">Você abre a Shopee, depois o Mercado Livre, depois a planilha. Confere estoque na mão, emite nota em outro sistema, imprime etiqueta uma por uma. No fim do mês, vendeu bastante e o dinheiro não aparece.</p>
-<p style="margin:16px 0 0;font-size:18px;line-height:1.65;color:#fff;font-weight:700">Não é falta de esforço. É falta de um lugar que junte tudo e faça a conta certa.</p>
-</div>
-<div style="flex:1 1 400px;min-width:0;background:#FEFEFE;color:#0f172a;border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.5)">
-<p style="margin:0;font-size:13px;font-weight:800;color:#64748b;letter-spacing:.08em">EXEMPLO ILUSTRATIVO · TÊNIS VENDIDO A R$ 129,90</p>
-<div style="margin-top:16px;display:flex;flex-direction:column;gap:8px;font-size:17px;font-weight:700">
-<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#017AFF;color:#fff"><span>Você vendeu</span><span>R$ 129,90</span></div>
-<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Comissão do marketplace</span><span style="color:#c8102e">R$ 18,18</span></div>
-<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Tarifa</span><span style="color:#c8102e">R$ 6,50</span></div>
-<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Parte do frete</span><span style="color:#c8102e">R$ 23,95</span></div>
-<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Imposto</span><span style="color:#c8102e">R$ 7,79</span></div>
-<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Custo + embalagem</span><span style="color:#c8102e">R$ 66,48</span></div>
-<div style="display:flex;justify-content:space-between;padding:16px;border-radius:12px;background:#15803d;color:#fff;font-size:22px;font-weight:900"><span>Sobrou</span><span>R$ 7,00</span></div>
-</div>
-<p style="margin:14px 0 0;font-size:14px;color:#475569">Você achava que ganhava R$ 30. O Base Organizada faz essa conta em cada anúncio, antes de você mudar o preço.</p>
-</div>
-</div>
+<section class="sec alt">
+ <div class="wrap split">
+  <div>
+   <p class="eyebrow" style="color:#FF5A6E">A dor</p>
+   <h2 class="display h2">Você vende muito. <span style="color:#FF5A6E">Mas sabe quanto sobra?</span></h2>
+   <p class="lead" style="margin-left:0">Você abre a Shopee, depois o Mercado Livre, depois a planilha. Confere estoque na mão, emite nota em outro sistema, imprime etiqueta uma por uma. No fim do mês, vendeu bastante e o dinheiro não aparece.</p>
+   <p class="lead" style="margin-left:0;color:#fff;font-weight:700">Não é falta de esforço. É falta de um lugar que junte tudo e faça a conta certa.</p>
+  </div>
+  <div class="conta">
+   <p style="margin:0;font-size:12px;font-weight:800;color:#64748b;letter-spacing:.08em">EXEMPLO ILUSTRATIVO · TÊNIS VENDIDO A R$ 129,90</p>
+   <div style="margin-top:16px">
+    <div class="row" style="background:#017AFF;color:#fff"><span>Você vendeu</span><span>R$ 129,90</span></div>
+    <div class="row neg"><span>− Comissão do marketplace</span><span>R$ 18,18</span></div>
+    <div class="row neg"><span>− Tarifa</span><span>R$ 6,50</span></div>
+    <div class="row neg"><span>− Parte do frete</span><span>R$ 23,95</span></div>
+    <div class="row neg"><span>− Imposto</span><span>R$ 7,79</span></div>
+    <div class="row neg"><span>− Custo + embalagem</span><span>R$ 66,48</span></div>
+    <div class="row" style="background:#15803d;color:#fff;font-size:21px;font-weight:900;padding:16px"><span>Sobrou</span><span>R$ 7,00</span></div>
+   </div>
+   <p style="margin:14px 0 0;font-size:14px;color:#475569">Você achava que ganhava R$ 30. O Base Organizada faz essa conta em cada anúncio, antes de você mudar o preço.</p>
+  </div>
+ </div>
 </section>
 
 <!-- VIRADA -->
-<section style="max-width:1200px;margin:0 auto;padding:88px 24px;text-align:center">
-<p style="margin:0 0 12px;color:#7fb8ff;font-weight:800;letter-spacing:.1em;font-size:14px">A VIRADA</p>
-<h2 style="margin:0 auto;max-width:900px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1;text-transform:uppercase">Feito por quem vende em marketplace, <span style="color:#017AFF">pra quem vende em marketplace.</span></h2>
-<p style="margin:20px auto 0;max-width:720px;font-size:18px;line-height:1.6;color:#C9D4F5">O Base Organizada nasceu dentro de uma operação de marketplace. Cada tela resolve um problema que a gente viveu.</p>
-<div style="margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-weight:700;font-size:16px">
-<span style="padding:12px 20px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid #017AFF">Taxa que muda</span>
-<span style="padding:12px 20px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid #017AFF">Anúncio sem vínculo</span>
-<span style="padding:12px 20px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid #017AFF">Pedido atrasado</span>
-<span style="padding:12px 20px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid #017AFF">Etiqueta que não sai</span>
-</div>
+<section class="sec center">
+ <div class="wrap">
+  <p class="eyebrow">A virada</p>
+  <h2 class="display h2" style="max-width:900px;margin:0 auto">Feito por quem vende em marketplace, <span class="b">pra quem vende em marketplace.</span></h2>
+  <p class="lead">O Base Organizada nasceu dentro de uma operação de marketplace. Cada tela resolve um problema que a gente viveu.</p>
+  <div class="pills"><span>Taxa que muda</span><span>Anúncio sem vínculo</span><span>Pedido atrasado</span><span>Etiqueta que não sai</span></div>
+ </div>
 </section>
 
 <!-- RECURSOS -->
 <section id="recursos" style="background:linear-gradient(180deg,#00022B,#020a3f 50%,#00022B)">
-<div style="max-width:1200px;margin:0 auto;padding:40px 24px 96px">
-<h2 style="margin:0;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1;text-transform:uppercase">O que você <span style="color:#017AFF">ganha</span></h2>
+ <div class="wrap" style="padding-top:24px;padding-bottom:88px">
+  <h2 class="display h2 center">O que você <span class="b">ganha</span></h2>
 
-<div style="margin-top:56px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<img src="assets/central-precos.webp" alt="Central de preços com lucro por anúncio" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
-<div style="flex:1 1 420px;min-width:0">
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">01 · CENTRAL DE PREÇOS</p>
-<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Lucro de verdade em cada anúncio.</h3>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Taxa do marketplace, frete, imposto e custo descontados na hora. Você vê quanto sobra antes de mudar o preço, e não depois.</p>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Tabela de preço por canal, margem em reais e em porcentagem, ROAS mínimo e ACOS máximo prontos para a publicidade.</p>
-</div>
-</div>
+  <div class="feat">
+   <img src="assets/central-precos.webp" alt="Central de preços com lucro por anúncio" loading="lazy">
+   <div>
+    <p class="eyebrow">01 · Central de preços</p>
+    <h3>Lucro de verdade em cada anúncio.</h3>
+    <p class="t">Taxa do marketplace, frete, imposto e custo descontados na hora. Você vê quanto sobra antes de mudar o preço, e não depois.</p>
+    <p class="t">Tabela de preço por canal, margem em reais e em porcentagem, ROAS mínimo e ACOS máximo prontos para a publicidade.</p>
+   </div>
+  </div>
 
-<div style="margin-top:72px;display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center">
-<div style="flex:1 1 420px;min-width:0">
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">02 · CATÁLOGO E VÍNCULO</p>
-<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Todas as lojas num lugar só.</h3>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Cadastre cada produto uma vez, em 9 etapas. Os anúncios da Shopee e do Mercado Livre ficam juntos e cada variação é ligada ao produto certo: único, atacado ou combo. Vinculou, acabou o chute.</p>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Apagou ou mudou no marketplace, muda aqui. O sistema mostra só o que existe.</p>
-</div>
-<img src="assets/vinculo.webp" alt="Tela de vínculo de anúncios" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
-</div>
+  <div class="feat rev">
+   <div>
+    <p class="eyebrow">02 · Catálogo e vínculo</p>
+    <h3>Todas as lojas num lugar só.</h3>
+    <p class="t">Cadastre cada produto uma vez. Os anúncios da Shopee e do Mercado Livre ficam juntos e cada variação é ligada ao produto certo: único, atacado ou combo. Vinculou, acabou o chute.</p>
+    <p class="t">Apagou ou mudou no marketplace, muda aqui. O sistema mostra só o que existe.</p>
+   </div>
+   <img src="assets/vinculo.webp" alt="Tela de vínculo de anúncios" loading="lazy">
+  </div>
 
-<div style="margin-top:72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<img src="assets/criacao.webp" alt="Tela de criação de anúncios" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
-<div style="flex:1 1 420px;min-width:0">
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">03 · CRIAÇÃO DE ANÚNCIOS</p>
-<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Muda uma vez. Atualiza todos.</h3>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">A criação parte do produto que você já cadastrou: monte títulos e capas e o sistema cria as combinações. Precisa mudar título, descrição ou fotos? Muda no produto e manda para todos os anúncios vinculados.</p>
-</div>
-</div>
+  <div class="feat">
+   <img src="assets/criacao.webp" alt="Tela de criação de anúncios" loading="lazy">
+   <div>
+    <p class="eyebrow">03 · Criação de anúncios</p>
+    <h3>Muda uma vez. Atualiza todos.</h3>
+    <p class="t">A criação parte do produto que você já cadastrou: monte títulos e capas e o sistema cria as combinações. Mudou título, descrição ou fotos no produto? Manda para todos os anúncios vinculados.</p>
+   </div>
+  </div>
 
-<div style="margin-top:72px;display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center">
-<div style="flex:1 1 420px;min-width:0">
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">04 · EXPEDIÇÃO E NOTA FISCAL</p>
-<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Expedição sem fila. Você só embala.</h3>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Nota fiscal direto na SEFAZ, com o certificado da sua empresa e sem custo por nota. Etiqueta liberada sozinha e impressão programada: na hora que você marcar, etiquetas e notas saem na impressora.</p>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Separa, confere, embala: o mesmo processo todo dia. Cada pedido mostra o prazo de envio com cronômetro, e você vê o atraso antes que ele aconteça.</p>
-</div>
-<img src="assets/pedidos.webp" alt="Pedidos com cronômetro de prazo" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
-</div>
+  <div class="feat rev">
+   <div>
+    <p class="eyebrow">04 · Expedição e nota fiscal</p>
+    <h3>Expedição sem fila. Você só embala.</h3>
+    <p class="t">Nota fiscal direto na SEFAZ, com o certificado da sua empresa e sem custo por nota. Na hora que você marcar, etiquetas e notas saem na impressora.</p>
+    <p class="t">Cada pedido mostra o prazo de envio com cronômetro, e você vê o atraso antes que ele aconteça.</p>
+   </div>
+   <img src="assets/pedidos.webp" alt="Pedidos com cronômetro de prazo" loading="lazy">
+  </div>
 
-<div style="margin-top:72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<img src="assets/dre.webp" alt="DRE gerencial" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
-<div style="flex:1 1 420px;min-width:0">
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">05 · ESTOQUE, EQUIPE E FINANCEIRO</p>
-<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Pare de confundir faturamento com lucro.</h3>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Contas a pagar e a receber, caixas, bancos e a DRE do mês. Estoque com depósitos e movimentações enviado para os anúncios, sem vender o que já acabou.</p>
-<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Cada pessoa da equipe com o próprio login, e você libera só o que ela pode ver, incluir, editar ou excluir.</p>
-</div>
-</div>
-</div>
+  <div class="feat">
+   <img src="assets/dre.webp" alt="DRE gerencial" loading="lazy">
+   <div>
+    <p class="eyebrow">05 · Estoque, equipe e financeiro</p>
+    <h3>Pare de confundir faturamento com lucro.</h3>
+    <p class="t">Contas a pagar e a receber, caixas, bancos e a DRE do mês. Estoque com depósitos e movimentações enviado para os anúncios, sem vender o que já acabou.</p>
+    <p class="t">Cada pessoa da equipe com o próprio login, e você libera só o que ela pode ver, incluir, editar ou excluir.</p>
+   </div>
+  </div>
+ </div>
 </section>
 
 <!-- ORGANIZADO -->
-<section style="max-width:1200px;margin:0 auto;padding:88px 24px;text-align:center">
-<h2 style="margin:0 auto;max-width:900px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1;text-transform:uppercase">A palavra que você nunca viu no seu sistema antigo: <span style="color:#017AFF">organizado.</span></h2>
-<p style="margin:20px auto 0;max-width:720px;font-size:18px;line-height:1.6;color:#C9D4F5">Ao entrar, você vê na hora o que atrapalha a operação: anúncio sem vínculo, produto sem custo, venda com prejuízo, pedido perto de atrasar. Resolveu tudo? Aparece 100%.</p>
-<div style="margin-top:40px;display:flex;gap:32px;justify-content:center;align-items:center;flex-wrap:wrap">
-<figure style="margin:0;flex:0 1 280px"><img src="assets/pendencias.webp" alt="Início com pendências, 81%" style="width:100%;border-radius:28px;border:6px solid #3a1420;box-shadow:0 0 50px rgba(255,46,69,.3)"><figcaption style="margin-top:12px;font-weight:800;color:#FF5A6E">Antes: 81%, precisa de atenção</figcaption></figure>
-<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#017AFF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-<figure style="margin:0;flex:0 1 280px"><img src="assets/organizado.webp" alt="Início organizado, 100%" style="width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 70px rgba(1,122,255,.5)"><figcaption style="margin-top:12px;font-weight:800;color:#7fb8ff">Depois: 100% organizado</figcaption></figure>
-</div>
+<section class="sec center">
+ <div class="wrap">
+  <h2 class="display h2" style="max-width:900px;margin:0 auto">A palavra que você nunca viu no seu sistema antigo: <span class="b">organizado.</span></h2>
+  <p class="lead">Ao entrar, você vê na hora o que atrapalha a operação: anúncio sem vínculo, produto sem custo, venda com prejuízo, pedido perto de atrasar. Resolveu tudo? Aparece 100%.</p>
+  <div class="ad">
+   <figure><img src="assets/pendencias.webp" alt="Início com pendências, 81%" loading="lazy" style="border:6px solid #3a1420;box-shadow:0 0 50px rgba(255,46,69,.3)"><figcaption style="color:#FF5A6E">Antes: 81%, precisa de atenção</figcaption></figure>
+   <svg class="arrow" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#017AFF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+   <figure><img src="assets/organizado.webp" alt="Início organizado, 100%" loading="lazy" style="border:6px solid #1a2470;box-shadow:0 0 70px rgba(1,122,255,.5)"><figcaption style="color:#7fb8ff">Depois: 100% organizado</figcaption></figure>
+  </div>
+ </div>
 </section>
 
-<!-- IMPLANTAÇÃO -->
-<section id="implantacao" style="background:#000118;border-top:1px solid #10164a;border-bottom:1px solid #10164a">
-<div style="max-width:1100px;margin:0 auto;padding:88px 24px;text-align:center">
-<h2 style="margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1;text-transform:uppercase">Difícil de implantar? <span style="color:#017AFF">Não precisa ser.</span></h2>
-<div style="margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;text-align:left">
-<div style="padding:32px;border-radius:24px;background:#0a0f45;border:1px solid #1a2470">
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">OPÇÃO 1</p>
-<h3 style="margin:8px 0 0;font-size:28px;font-weight:900">No seu ritmo</h3>
-<p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Você faz a implantação por sua conta. Conecta a loja pela página oficial do marketplace e o sistema puxa anúncios e pedidos sozinho.</p>
-</div>
-<div style="padding:32px;border-radius:24px;background:#0a0f45;border:2px solid #017AFF;box-shadow:0 0 50px rgba(1,122,255,.3)">
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">OPÇÃO 2</p>
-<h3 style="margin:8px 0 0;font-size:28px;font-weight:900">Nosso time configura</h3>
-<p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">A gente configura tudo com você, pra você começar a usar sem perder tempo. Implantação guiada por R$ 1.119,90.</p>
-</div>
-</div>
-<p style="margin:32px 0 0;font-family:Anton,Impact,sans-serif;font-size:clamp(40px,6vw,72px);line-height:1;color:#017AFF">30 DIAS GRÁTIS</p>
-<p style="margin:8px 0 0;font-size:17px;color:#C9D4F5">Os dois caminhos começam do mesmo jeito.</p>
-</div>
-</section>
-
-<!-- PROVA + OFERTA -->
-<section style="max-width:1200px;margin:0 auto;padding:88px 24px">
-<h2 style="margin:0;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(34px,4.5vw,54px);line-height:1;text-transform:uppercase">Quem já organizou a base</h2>
-<div style="margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
-<blockquote style="margin:0;padding:24px;border-radius:20px;border:1px dashed #3a4790;color:#8F9BC7;font-size:16px;line-height:1.6">[Depoimento real: nome, loja e um número — horas economizadas, pedidos por dia ou margem recuperada]</blockquote>
-<blockquote style="margin:0;padding:24px;border-radius:20px;border:1px dashed #3a4790;color:#8F9BC7;font-size:16px;line-height:1.6">[Depoimento real: nome, loja e um número]</blockquote>
-<blockquote style="margin:0;padding:24px;border-radius:20px;border:1px dashed #3a4790;color:#8F9BC7;font-size:16px;line-height:1.6">[Depoimento real: nome, loja e um número]</blockquote>
-</div>
-<div id="oferta" style="margin:64px auto 0;max-width:1000px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
-<div style="padding:36px 32px;border-radius:28px;background:#0a0f45;border:1px solid #1a2470;display:flex;flex-direction:column">
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">OPÇÃO 1 · COMECE SOZINHO</p>
-<h3 style="margin:10px 0 0;font-size:30px;font-weight:900">Cadastre-se e comece a usar agora</h3>
-<p style="margin:14px 0 0;font-size:44px;font-weight:900">R$ 0 <span style="font-size:18px;font-weight:700;color:#8F9BC7">de implantação</span></p>
-<ul style="margin:16px 0 0;padding-left:20px;font-size:17px;line-height:1.8;color:#C9D4F5;flex:1">
-<li>30 dias grátis</li><li>Você conecta suas lojas no seu ritmo</li><li>O sistema puxa anúncios e pedidos sozinho</li></ul>
-<a class="ghost" href="https://baseorganizada.com.br" style="margin-top:24px;text-align:center;color:#fff;text-decoration:none;padding:18px 24px;border-radius:999px;font-weight:900;font-size:18px;border:2px solid #017AFF">Criar minha conta grátis</a>
-</div>
-<div style="padding:36px 32px;border-radius:28px;background:#0a0f45;border:2px solid #017AFF;box-shadow:0 0 70px rgba(1,122,255,.35);display:flex;flex-direction:column;position:relative">
-<span style="position:absolute;top:-14px;right:24px;background:#017AFF;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:900;letter-spacing:.06em">MAIS RÁPIDO</span>
-<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">OPÇÃO 2 · IMPLANTAÇÃO GUIADA</p>
-<h3 style="margin:10px 0 0;font-size:30px;font-weight:900">Nosso time configura tudo com você</h3>
-<p style="margin:14px 0 0;font-size:44px;font-weight:900">R$ 1.119,90 <span style="font-size:18px;font-weight:700;color:#8F9BC7">implantação</span></p>
-<ul style="margin:16px 0 0;padding-left:20px;font-size:17px;line-height:1.8;color:#C9D4F5;flex:1">
-<li>30 dias grátis do sistema</li><li>Configuração feita junto com o nosso time</li><li>Suporte de quem conhece marketplace por dentro</li></ul>
-<a class="btn" href="https://www.asaas.com/000/c/tk0psbkev6hvzjw7" style="margin-top:24px;text-align:center;background:#017AFF;color:#fff;text-decoration:none;padding:18px 24px;border-radius:999px;font-weight:900;font-size:18px;box-shadow:0 0 40px rgba(1,122,255,.55)">Quero a implantação guiada</a>
-</div>
-</div>
+<!-- OFERTA -->
+<section id="oferta" class="sec alt">
+ <div class="wrap">
+  <div class="offer">
+   <p class="eyebrow">Teste sem compromisso</p>
+   <p class="big">30 DIAS GRÁTIS</p>
+   <ul>
+    <li>Crie sua conta e comece a usar no mesmo dia</li>
+    <li>Conecte Shopee, Mercado Livre e loja física pela página oficial, sem passar sua senha</li>
+    <li>O sistema puxa anúncios e pedidos sozinho</li>
+    <li>Suporte de quem conhece marketplace por dentro</li>
+   </ul>
+   <div class="cta-wrap">
+    <a class="cta" href="https://baseorganizada.com.br"><span class="tx"><small>Comece agora</small>Cadastre-se · 30 dias grátis</span><span class="arr"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+   </div>
+  </div>
+ </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" style="background:#000118;border-top:1px solid #10164a">
-<div style="max-width:860px;margin:0 auto;padding:88px 24px">
-<h2 style="margin:0 0 32px;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(34px,4.5vw,54px);line-height:1;text-transform:uppercase">Perguntas frequentes</h2>
-<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Funciona com quais marketplaces?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Shopee e Mercado Livre, com integração oficial, e loja física. Outros canais estão a caminho.</p></details>
-<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Preciso de conhecimento técnico?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Não. Você conecta a loja pela página oficial do marketplace e o sistema puxa anúncios e pedidos sozinho.</p></details>
-<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Minha senha do marketplace fica com vocês?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Não. A conexão é feita pela página oficial e sua senha não passa pelo sistema.</p></details>
-<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Emite nota fiscal?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Sim, direto na SEFAZ, com o certificado da sua empresa e sem custo por nota.</p></details>
-<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Tenho mais de uma empresa e várias lojas. Dá?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Dá. Cada loja fica ligada à empresa que emite a nota dela.</p></details>
-</div>
+<section id="faq" class="sec">
+ <div class="wrap" style="max-width:860px">
+  <h2 class="display center" style="font-size:clamp(32px,4.5vw,54px);margin-bottom:28px">Perguntas frequentes</h2>
+  <details><summary>Com quais canais o sistema integra?</summary><p>No momento, Shopee e Mercado Livre, com integração oficial, e loja física. Outros canais estão a caminho.</p></details>
+  <details><summary>Preciso de conhecimento técnico?</summary><p>Não. Você conecta a loja pela página oficial do marketplace e o sistema puxa anúncios e pedidos sozinho.</p></details>
+  <details><summary>Minha senha do marketplace fica com vocês?</summary><p>Não. A conexão é feita pela página oficial e sua senha não passa pelo sistema.</p></details>
+  <details><summary>Emite nota fiscal?</summary><p>Sim, direto na SEFAZ, com o certificado da sua empresa e sem custo por nota.</p></details>
+  <details><summary>Tenho mais de uma empresa e várias lojas. Dá?</summary><p>Dá. Cada loja fica ligada à empresa que emite a nota dela.</p></details>
+ </div>
 </section>
 
 <!-- CHAMADA FINAL -->
-<section style="padding:96px 24px;text-align:center;background:radial-gradient(800px 400px at 50% 50%,rgba(1,122,255,.25),transparent 70%)">
-<h2 style="margin:0 auto;max-width:900px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,6vw,80px);line-height:.98;text-transform:uppercase">Você já trabalha demais para <span style="color:#017AFF">não saber quanto ganha.</span></h2>
-<p style="margin:20px auto 0;max-width:640px;font-size:19px;line-height:1.6;color:#C9D4F5">Organize a base, enxergue o lucro e deixe o sistema fazer o resto.</p>
-<div style="margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="https://baseorganizada.com.br" style="background:#017AFF;color:#fff;text-decoration:none;padding:20px 32px;border-radius:999px;font-weight:900;font-size:19px;box-shadow:0 0 50px rgba(1,122,255,.6)">Começar sozinho · 30 dias grátis</a><a class="ghost" href="https://www.asaas.com/000/c/tk0psbkev6hvzjw7" style="color:#fff;text-decoration:none;padding:20px 30px;border-radius:999px;font-weight:900;font-size:19px;border:2px solid #017AFF">Implantação guiada · R$ 1.119,90</a></div>
+<section class="sec center" style="background:radial-gradient(800px 400px at 50% 50%,rgba(1,122,255,.25),transparent 70%)">
+ <div class="wrap">
+  <h2 class="display" style="max-width:900px;margin:0 auto;font-size:clamp(38px,6vw,80px);line-height:.98">Você já trabalha demais para <span class="b">não saber quanto ganha.</span></h2>
+  <p class="lead">Organize a base, enxergue o lucro e deixe o sistema fazer o resto.</p>
+ </div>
 </section>
 
-<footer style="border-top:1px solid #10164a;padding:32px 24px;display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap;max-width:1200px;margin:0 auto;font-size:14px;color:#8F9BC7">
-<img src="assets/logo.png" alt="Base Organizada" style="height:32px;width:auto">
-<span>baseorganizada.com.br · @baseorganizadaoficial</span>
-<span>Integra com Shopee e Mercado Livre.</span>
+<footer>
+ <img src="assets/logo.png" alt="Base Organizada" style="height:34px;width:auto" loading="lazy">
+ <span>Integramos no momento com Shopee, Mercado Livre e loja física.</span>
+ <span>baseorganizada.com.br · @baseorganizadaoficial</span>
 </footer>
+
+<!-- CTA FLUTUANTE -->
+<div class="float">
+ <a class="cta" href="https://baseorganizada.com.br"><span class="tx"><small>30 dias grátis</small>Cadastre-se agora</span><span class="arr"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </div>
 
 <script>
 (function(){
- var v=document.getElementById('v'),b=document.getElementById('som');
+ if(location.protocol==='http:'&&location.hostname==='lp.baseorganizada.com.br'){fetch('https://lp.baseorganizada.com.br/assets/logo.png',{method:'HEAD',mode:'no-cors'}).then(function(){location.replace('https://'+location.host+location.pathname+location.search)}).catch(function(){});}
+ var v=document.getElementById('v'),b=document.getElementById('som'),box=document.getElementById('vsl');
  var mob=window.matchMedia('(max-width:700px)').matches;
- v.poster=mob?'assets/vsl-poster-9x16.jpg':'assets/vsl-poster.jpg';
+ var poster=mob?'assets/vsl-poster-9x16.jpg':'assets/vsl-poster.jpg';
+ box.style.backgroundImage='url('+poster+')';v.poster=poster;
  v.src=mob?'assets/vsl-9x16.mp4':'assets/vsl-16x9.mp4';
- v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});
- v.addEventListener('pause',function(){v.play()});
+ var comSom=false;
+ function ligarSom(){ if(comSom)return; comSom=true; v.muted=false; v.volume=1; v.currentTime=0; v.play().catch(function(){}); b.hidden=true; limpar(); }
+ function limpar(){ ['pointerdown','touchend','keydown','click'].forEach(function(e){document.removeEventListener(e,ligarSom,true)}); }
+ // 1) tenta começar já com som
+ v.muted=false;
+ v.play().then(function(){ comSom=true; })
+ .catch(function(){
+   // 2) navegador bloqueou o som: começa mudo e liga o som (do início) no primeiro toque em qualquer lugar
+   v.muted=true; v.play().catch(function(){});
+   b.hidden=false;
+   ['pointerdown','touchend','keydown','click'].forEach(function(e){document.addEventListener(e,ligarSom,true)});
+ });
+ b.addEventListener('click',function(e){e.preventDefault();ligarSom();});
+ // sem pausar, sem voltar, sem avançar
+ v.addEventListener('pause',function(){ if(!document.hidden) v.play().catch(function(){}); });
+ var last=0; v.addEventListener('timeupdate',function(){ if(v.currentTime>last+1.5 && v.currentTime>1.5){ v.currentTime=last; } last=v.currentTime; });
+ v.addEventListener('ended',function(){ last=0; });
+ v.addEventListener('seeking',function(){ if(v.currentTime<0.5) last=0; });
  v.addEventListener('contextmenu',function(e){e.preventDefault()});
- document.addEventListener('visibilitychange',function(){if(!document.hidden)v.play()});
- b.addEventListener('click',function(){v.muted=false;v.currentTime=0;v.play();b.style.display='none'});
+ document.addEventListener('visibilitychange',function(){ if(!document.hidden) v.play().catch(function(){}); });
 })();
 </script>
 </body>
