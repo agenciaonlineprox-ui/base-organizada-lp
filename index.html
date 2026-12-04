@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Base Organizada — Pare de vender no escuro</title>
+<meta name="description" content="ERP para quem vende na Shopee e no Mercado Livre: lucro real de cada anúncio, pedidos, notas e etiquetas num lugar só. 30 dias grátis.">
+<meta property="og:title" content="Base Organizada — Pare de vender no escuro">
+<meta property="og:description" content="Veja o lucro real de cada anúncio e despache Shopee, Mercado Livre e loja física de um lugar só. 30 dias grátis.">
+<meta property="og:image" content="assets/vsl-poster.jpg">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#00022B}
+a{color:#7fb8ff}a:hover{color:#ffffff}
+.btn:hover{filter:brightness(1.12)}
+.ghost:hover{background:rgba(255,255,255,.08)}
+
+html{scroll-behavior:smooth}*{box-sizing:border-box}img{max-width:100%}
+.vsl{position:relative;margin:48px auto 0;max-width:960px;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(1,122,255,.45);box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 80px rgba(1,122,255,.25);background:#000}
+.vsl video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+#som{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:14px 22px;border:0;border-radius:999px;background:#017AFF;color:#fff;font:800 16px Inter,sans-serif;cursor:pointer;box-shadow:0 0 0 8px rgba(1,122,255,.25),0 0 40px rgba(1,122,255,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 16px rgba(1,122,255,.08),0 0 50px rgba(1,122,255,.9)}}
+@media (max-width:700px){.vsl{aspect-ratio:9/16;max-width:420px}}
+</style>
+</head>
+<body>
+<div style="background:#00022B;color:#FEFEFE;font-family:Inter,system-ui,sans-serif;min-width:320px;overflow:hidden">
+
+<!-- NAV -->
+<header style="max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+<img src="assets/logo.png" alt="Base Organizada" style="height:40px;width:auto">
+<nav style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-size:15px;font-weight:600">
+<a href="#recursos" style="color:#B9C6F0;text-decoration:none">Recursos</a>
+<a href="#implantacao" style="color:#B9C6F0;text-decoration:none">Implantação</a>
+<a href="#faq" style="color:#B9C6F0;text-decoration:none">Dúvidas</a>
+<a class="btn" href="https://baseorganizada.com.br" style="background:#017AFF;color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:800">Começar grátis</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section style="max-width:1200px;margin:0 auto;padding:48px 24px 72px;text-align:center">
+<p style="display:inline-block;margin:0 0 24px;padding:8px 16px;border:1px solid rgba(1,122,255,.6);border-radius:999px;color:#7fb8ff;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase">ERP para quem vende na Shopee e no Mercado Livre</p>
+<h1 style="margin:0 auto;max-width:980px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(48px,8vw,104px);line-height:.95;text-transform:uppercase;letter-spacing:.5px">Pare de vender <span style="color:#017AFF">no escuro.</span></h1>
+<p style="margin:24px auto 0;max-width:720px;font-size:clamp(17px,2vw,21px);line-height:1.55;color:#C9D4F5">Veja o lucro real de cada anúncio e despache Shopee, Mercado Livre e loja física de um lugar só. Sem planilha, sem retrabalho e sem susto no fim do mês.</p>
+<div style="margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+<a class="btn" href="https://baseorganizada.com.br" style="background:#017AFF;color:#fff;text-decoration:none;padding:18px 30px;border-radius:999px;font-weight:900;font-size:18px;box-shadow:0 0 40px rgba(1,122,255,.55)">Começar sozinho · 30 dias grátis</a>
+<a class="ghost" href="#oferta" style="color:#fff;text-decoration:none;padding:18px 26px;border-radius:999px;font-weight:800;font-size:18px;border:2px solid #017AFF">Quero implantação guiada</a>
+</div>
+<p style="margin:16px 0 0;font-size:14px;color:#8F9BC7">Comece sozinho ou com implantação guiada pelo nosso time. Os dois começam com 30 dias grátis.</p>
+<div id="vsl" class="vsl">
+<video id="v" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate nofullscreen noremoteplayback" poster="assets/vsl-poster.jpg"></video>
+<button id="som" type="button"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 010 6M19 6a8 8 0 010 12"/></svg>Toque para ativar o som</button>
+</div>
+</section>
+
+<!-- DOR -->
+<section style="background:#000118;border-top:1px solid #10164a;border-bottom:1px solid #10164a">
+<div style="max-width:1200px;margin:0 auto;padding:88px 24px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 440px;min-width:0">
+<p style="margin:0 0 12px;color:#FF5A6E;font-weight:800;letter-spacing:.1em;font-size:14px">A DOR</p>
+<h2 style="margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(38px,5vw,64px);line-height:1;text-transform:uppercase">Você vende muito. <span style="color:#FF5A6E">Mas sabe quanto sobra?</span></h2>
+<p style="margin:24px 0 0;font-size:18px;line-height:1.65;color:#C9D4F5">Você abre a Shopee, depois o Mercado Livre, depois a planilha. Confere estoque na mão, emite nota em outro sistema, imprime etiqueta uma por uma. No fim do mês, vendeu bastante e o dinheiro não aparece.</p>
+<p style="margin:16px 0 0;font-size:18px;line-height:1.65;color:#fff;font-weight:700">Não é falta de esforço. É falta de um lugar que junte tudo e faça a conta certa.</p>
+</div>
+<div style="flex:1 1 400px;min-width:0;background:#FEFEFE;color:#0f172a;border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.5)">
+<p style="margin:0;font-size:13px;font-weight:800;color:#64748b;letter-spacing:.08em">EXEMPLO ILUSTRATIVO · TÊNIS VENDIDO A R$ 129,90</p>
+<div style="margin-top:16px;display:flex;flex-direction:column;gap:8px;font-size:17px;font-weight:700">
+<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#017AFF;color:#fff"><span>Você vendeu</span><span>R$ 129,90</span></div>
+<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Comissão do marketplace</span><span style="color:#c8102e">R$ 18,18</span></div>
+<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Tarifa</span><span style="color:#c8102e">R$ 6,50</span></div>
+<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Parte do frete</span><span style="color:#c8102e">R$ 23,95</span></div>
+<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Imposto</span><span style="color:#c8102e">R$ 7,79</span></div>
+<div style="display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px;background:#f1f5f9"><span>− Custo + embalagem</span><span style="color:#c8102e">R$ 66,48</span></div>
+<div style="display:flex;justify-content:space-between;padding:16px;border-radius:12px;background:#15803d;color:#fff;font-size:22px;font-weight:900"><span>Sobrou</span><span>R$ 7,00</span></div>
+</div>
+<p style="margin:14px 0 0;font-size:14px;color:#475569">Você achava que ganhava R$ 30. O Base Organizada faz essa conta em cada anúncio, antes de você mudar o preço.</p>
+</div>
+</div>
+</section>
+
+<!-- VIRADA -->
+<section style="max-width:1200px;margin:0 auto;padding:88px 24px;text-align:center">
+<p style="margin:0 0 12px;color:#7fb8ff;font-weight:800;letter-spacing:.1em;font-size:14px">A VIRADA</p>
+<h2 style="margin:0 auto;max-width:900px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1;text-transform:uppercase">Feito por quem vende em marketplace, <span style="color:#017AFF">pra quem vende em marketplace.</span></h2>
+<p style="margin:20px auto 0;max-width:720px;font-size:18px;line-height:1.6;color:#C9D4F5">O Base Organizada nasceu dentro de uma operação de marketplace. Cada tela resolve um problema que a gente viveu.</p>
+<div style="margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-weight:700;font-size:16px">
+<span style="padding:12px 20px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid #017AFF">Taxa que muda</span>
+<span style="padding:12px 20px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid #017AFF">Anúncio sem vínculo</span>
+<span style="padding:12px 20px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid #017AFF">Pedido atrasado</span>
+<span style="padding:12px 20px;border-radius:999px;background:rgba(1,122,255,.14);border:1px solid #017AFF">Etiqueta que não sai</span>
+</div>
+</section>
+
+<!-- RECURSOS -->
+<section id="recursos" style="background:linear-gradient(180deg,#00022B,#020a3f 50%,#00022B)">
+<div style="max-width:1200px;margin:0 auto;padding:40px 24px 96px">
+<h2 style="margin:0;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1;text-transform:uppercase">O que você <span style="color:#017AFF">ganha</span></h2>
+
+<div style="margin-top:56px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<img src="assets/central-precos.webp" alt="Central de preços com lucro por anúncio" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
+<div style="flex:1 1 420px;min-width:0">
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">01 · CENTRAL DE PREÇOS</p>
+<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Lucro de verdade em cada anúncio.</h3>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Taxa do marketplace, frete, imposto e custo descontados na hora. Você vê quanto sobra antes de mudar o preço, e não depois.</p>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Tabela de preço por canal, margem em reais e em porcentagem, ROAS mínimo e ACOS máximo prontos para a publicidade.</p>
+</div>
+</div>
+
+<div style="margin-top:72px;display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center">
+<div style="flex:1 1 420px;min-width:0">
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">02 · CATÁLOGO E VÍNCULO</p>
+<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Todas as lojas num lugar só.</h3>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Cadastre cada produto uma vez, em 9 etapas. Os anúncios da Shopee e do Mercado Livre ficam juntos e cada variação é ligada ao produto certo: único, atacado ou combo. Vinculou, acabou o chute.</p>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Apagou ou mudou no marketplace, muda aqui. O sistema mostra só o que existe.</p>
+</div>
+<img src="assets/vinculo.webp" alt="Tela de vínculo de anúncios" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
+</div>
+
+<div style="margin-top:72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<img src="assets/criacao.webp" alt="Tela de criação de anúncios" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
+<div style="flex:1 1 420px;min-width:0">
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">03 · CRIAÇÃO DE ANÚNCIOS</p>
+<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Muda uma vez. Atualiza todos.</h3>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">A criação parte do produto que você já cadastrou: monte títulos e capas e o sistema cria as combinações. Precisa mudar título, descrição ou fotos? Muda no produto e manda para todos os anúncios vinculados.</p>
+</div>
+</div>
+
+<div style="margin-top:72px;display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center">
+<div style="flex:1 1 420px;min-width:0">
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">04 · EXPEDIÇÃO E NOTA FISCAL</p>
+<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Expedição sem fila. Você só embala.</h3>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Nota fiscal direto na SEFAZ, com o certificado da sua empresa e sem custo por nota. Etiqueta liberada sozinha e impressão programada: na hora que você marcar, etiquetas e notas saem na impressora.</p>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Separa, confere, embala: o mesmo processo todo dia. Cada pedido mostra o prazo de envio com cronômetro, e você vê o atraso antes que ele aconteça.</p>
+</div>
+<img src="assets/pedidos.webp" alt="Pedidos com cronômetro de prazo" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
+</div>
+
+<div style="margin-top:72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<img src="assets/dre.webp" alt="DRE gerencial" style="flex:0 1 300px;width:300px;max-width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 60px rgba(1,122,255,.3)">
+<div style="flex:1 1 420px;min-width:0">
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">05 · ESTOQUE, EQUIPE E FINANCEIRO</p>
+<h3 style="margin:8px 0 0;font-size:34px;font-weight:900;line-height:1.15">Pare de confundir faturamento com lucro.</h3>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Contas a pagar e a receber, caixas, bancos e a DRE do mês. Estoque com depósitos e movimentações enviado para os anúncios, sem vender o que já acabou.</p>
+<p style="margin:14px 0 0;font-size:18px;line-height:1.6;color:#C9D4F5">Cada pessoa da equipe com o próprio login, e você libera só o que ela pode ver, incluir, editar ou excluir.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ORGANIZADO -->
+<section style="max-width:1200px;margin:0 auto;padding:88px 24px;text-align:center">
+<h2 style="margin:0 auto;max-width:900px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1;text-transform:uppercase">A palavra que você nunca viu no seu sistema antigo: <span style="color:#017AFF">organizado.</span></h2>
+<p style="margin:20px auto 0;max-width:720px;font-size:18px;line-height:1.6;color:#C9D4F5">Ao entrar, você vê na hora o que atrapalha a operação: anúncio sem vínculo, produto sem custo, venda com prejuízo, pedido perto de atrasar. Resolveu tudo? Aparece 100%.</p>
+<div style="margin-top:40px;display:flex;gap:32px;justify-content:center;align-items:center;flex-wrap:wrap">
+<figure style="margin:0;flex:0 1 280px"><img src="assets/pendencias.webp" alt="Início com pendências, 81%" style="width:100%;border-radius:28px;border:6px solid #3a1420;box-shadow:0 0 50px rgba(255,46,69,.3)"><figcaption style="margin-top:12px;font-weight:800;color:#FF5A6E">Antes: 81%, precisa de atenção</figcaption></figure>
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#017AFF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+<figure style="margin:0;flex:0 1 280px"><img src="assets/organizado.webp" alt="Início organizado, 100%" style="width:100%;border-radius:28px;border:6px solid #1a2470;box-shadow:0 0 70px rgba(1,122,255,.5)"><figcaption style="margin-top:12px;font-weight:800;color:#7fb8ff">Depois: 100% organizado</figcaption></figure>
+</div>
+</section>
+
+<!-- IMPLANTAÇÃO -->
+<section id="implantacao" style="background:#000118;border-top:1px solid #10164a;border-bottom:1px solid #10164a">
+<div style="max-width:1100px;margin:0 auto;padding:88px 24px;text-align:center">
+<h2 style="margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1;text-transform:uppercase">Difícil de implantar? <span style="color:#017AFF">Não precisa ser.</span></h2>
+<div style="margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;text-align:left">
+<div style="padding:32px;border-radius:24px;background:#0a0f45;border:1px solid #1a2470">
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">OPÇÃO 1</p>
+<h3 style="margin:8px 0 0;font-size:28px;font-weight:900">No seu ritmo</h3>
+<p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Você faz a implantação por sua conta. Conecta a loja pela página oficial do marketplace e o sistema puxa anúncios e pedidos sozinho.</p>
+</div>
+<div style="padding:32px;border-radius:24px;background:#0a0f45;border:2px solid #017AFF;box-shadow:0 0 50px rgba(1,122,255,.3)">
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">OPÇÃO 2</p>
+<h3 style="margin:8px 0 0;font-size:28px;font-weight:900">Nosso time configura</h3>
+<p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">A gente configura tudo com você, pra você começar a usar sem perder tempo. Implantação guiada por R$ 1.119,90.</p>
+</div>
+</div>
+<p style="margin:32px 0 0;font-family:Anton,Impact,sans-serif;font-size:clamp(40px,6vw,72px);line-height:1;color:#017AFF">30 DIAS GRÁTIS</p>
+<p style="margin:8px 0 0;font-size:17px;color:#C9D4F5">Os dois caminhos começam do mesmo jeito.</p>
+</div>
+</section>
+
+<!-- PROVA + OFERTA -->
+<section style="max-width:1200px;margin:0 auto;padding:88px 24px">
+<h2 style="margin:0;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(34px,4.5vw,54px);line-height:1;text-transform:uppercase">Quem já organizou a base</h2>
+<div style="margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+<blockquote style="margin:0;padding:24px;border-radius:20px;border:1px dashed #3a4790;color:#8F9BC7;font-size:16px;line-height:1.6">[Depoimento real: nome, loja e um número — horas economizadas, pedidos por dia ou margem recuperada]</blockquote>
+<blockquote style="margin:0;padding:24px;border-radius:20px;border:1px dashed #3a4790;color:#8F9BC7;font-size:16px;line-height:1.6">[Depoimento real: nome, loja e um número]</blockquote>
+<blockquote style="margin:0;padding:24px;border-radius:20px;border:1px dashed #3a4790;color:#8F9BC7;font-size:16px;line-height:1.6">[Depoimento real: nome, loja e um número]</blockquote>
+</div>
+<div id="oferta" style="margin:64px auto 0;max-width:1000px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+<div style="padding:36px 32px;border-radius:28px;background:#0a0f45;border:1px solid #1a2470;display:flex;flex-direction:column">
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">OPÇÃO 1 · COMECE SOZINHO</p>
+<h3 style="margin:10px 0 0;font-size:30px;font-weight:900">Cadastre-se e comece a usar agora</h3>
+<p style="margin:14px 0 0;font-size:44px;font-weight:900">R$ 0 <span style="font-size:18px;font-weight:700;color:#8F9BC7">de implantação</span></p>
+<ul style="margin:16px 0 0;padding-left:20px;font-size:17px;line-height:1.8;color:#C9D4F5;flex:1">
+<li>30 dias grátis</li><li>Você conecta suas lojas no seu ritmo</li><li>O sistema puxa anúncios e pedidos sozinho</li></ul>
+<a class="ghost" href="https://baseorganizada.com.br" style="margin-top:24px;text-align:center;color:#fff;text-decoration:none;padding:18px 24px;border-radius:999px;font-weight:900;font-size:18px;border:2px solid #017AFF">Criar minha conta grátis</a>
+</div>
+<div style="padding:36px 32px;border-radius:28px;background:#0a0f45;border:2px solid #017AFF;box-shadow:0 0 70px rgba(1,122,255,.35);display:flex;flex-direction:column;position:relative">
+<span style="position:absolute;top:-14px;right:24px;background:#017AFF;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:900;letter-spacing:.06em">MAIS RÁPIDO</span>
+<p style="margin:0;color:#7fb8ff;font-weight:800;font-size:14px;letter-spacing:.1em">OPÇÃO 2 · IMPLANTAÇÃO GUIADA</p>
+<h3 style="margin:10px 0 0;font-size:30px;font-weight:900">Nosso time configura tudo com você</h3>
+<p style="margin:14px 0 0;font-size:44px;font-weight:900">R$ 1.119,90 <span style="font-size:18px;font-weight:700;color:#8F9BC7">implantação</span></p>
+<ul style="margin:16px 0 0;padding-left:20px;font-size:17px;line-height:1.8;color:#C9D4F5;flex:1">
+<li>30 dias grátis do sistema</li><li>Configuração feita junto com o nosso time</li><li>Suporte de quem conhece marketplace por dentro</li></ul>
+<a class="btn" href="https://www.asaas.com/000/c/tk0psbkev6hvzjw7" style="margin-top:24px;text-align:center;background:#017AFF;color:#fff;text-decoration:none;padding:18px 24px;border-radius:999px;font-weight:900;font-size:18px;box-shadow:0 0 40px rgba(1,122,255,.55)">Quero a implantação guiada</a>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:#000118;border-top:1px solid #10164a">
+<div style="max-width:860px;margin:0 auto;padding:88px 24px">
+<h2 style="margin:0 0 32px;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(34px,4.5vw,54px);line-height:1;text-transform:uppercase">Perguntas frequentes</h2>
+<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Funciona com quais marketplaces?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Shopee e Mercado Livre, com integração oficial, e loja física. Outros canais estão a caminho.</p></details>
+<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Preciso de conhecimento técnico?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Não. Você conecta a loja pela página oficial do marketplace e o sistema puxa anúncios e pedidos sozinho.</p></details>
+<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Minha senha do marketplace fica com vocês?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Não. A conexão é feita pela página oficial e sua senha não passa pelo sistema.</p></details>
+<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Emite nota fiscal?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Sim, direto na SEFAZ, com o certificado da sua empresa e sem custo por nota.</p></details>
+<details style="padding:20px 0;border-bottom:1px solid #1a2470"><summary style="cursor:pointer;font-size:19px;font-weight:800">Tenho mais de uma empresa e várias lojas. Dá?</summary><p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#C9D4F5">Dá. Cada loja fica ligada à empresa que emite a nota dela.</p></details>
+</div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section style="padding:96px 24px;text-align:center;background:radial-gradient(800px 400px at 50% 50%,rgba(1,122,255,.25),transparent 70%)">
+<h2 style="margin:0 auto;max-width:900px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,6vw,80px);line-height:.98;text-transform:uppercase">Você já trabalha demais para <span style="color:#017AFF">não saber quanto ganha.</span></h2>
+<p style="margin:20px auto 0;max-width:640px;font-size:19px;line-height:1.6;color:#C9D4F5">Organize a base, enxergue o lucro e deixe o sistema fazer o resto.</p>
+<div style="margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="https://baseorganizada.com.br" style="background:#017AFF;color:#fff;text-decoration:none;padding:20px 32px;border-radius:999px;font-weight:900;font-size:19px;box-shadow:0 0 50px rgba(1,122,255,.6)">Começar sozinho · 30 dias grátis</a><a class="ghost" href="https://www.asaas.com/000/c/tk0psbkev6hvzjw7" style="color:#fff;text-decoration:none;padding:20px 30px;border-radius:999px;font-weight:900;font-size:19px;border:2px solid #017AFF">Implantação guiada · R$ 1.119,90</a></div>
+</section>
+
+<footer style="border-top:1px solid #10164a;padding:32px 24px;display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap;max-width:1200px;margin:0 auto;font-size:14px;color:#8F9BC7">
+<img src="assets/logo.png" alt="Base Organizada" style="height:32px;width:auto">
+<span>baseorganizada.com.br · @baseorganizadaoficial</span>
+<span>Integra com Shopee e Mercado Livre.</span>
+</footer>
+</div>
+
+<script>
+(function(){
+ var v=document.getElementById('v'),b=document.getElementById('som');
+ var mob=window.matchMedia('(max-width:700px)').matches;
+ v.poster=mob?'assets/vsl-poster-9x16.jpg':'assets/vsl-poster.jpg';
+ v.src=mob?'assets/vsl-9x16.mp4':'assets/vsl-16x9.mp4';
+ v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});
+ v.addEventListener('pause',function(){v.play()});
+ v.addEventListener('contextmenu',function(e){e.preventDefault()});
+ document.addEventListener('visibilitychange',function(){if(!document.hidden)v.play()});
+ b.addEventListener('click',function(){v.muted=false;v.currentTime=0;v.play();b.style.display='none'});
+})();
+</script>
+</body>
+</html>
